@@ -1,12 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "0.1.4",
+  "versionCode": 6,
+  "versionName": "0.2.0",
   "minimumSupportedVersionCode": 2,
-  "downloadUrl": "https://runfello.com/downloads/RunFello-0.1.4-arm64.apk",
-  "sha256": "12b45c5bb3a28d7693c52e64d37cb0422d0332c79992368887f1fc6f9e4af2ac",
+  "downloadUrl": "https://runfello.com/downloads/RunFello-0.2.0-arm64.apk",
+  "sha256": "bcbc8610115b4aa9a10a1b3e4364de58c367dadbb8709da609d5490673971059",
   "releaseNotes": [
-    "连续静止时自动暂停计时",
-    "重新移动后自动恢复跑步",
-    "自动暂停状态同步给房间队友"
+    "自动暂停，并在重新移动后自动恢复",
+    "锁屏、切后台持续记录，弱网自动重连",
+    "GPS 漂移过滤与轨迹平滑纠偏",
+    "新增实时配速、公里分段、热量、海拔与累计爬升",
+    "异常退出后恢复未完成跑步"
   ]
 }
