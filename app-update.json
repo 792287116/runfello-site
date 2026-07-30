@@ -1,0 +1,12 @@
+{
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "minimumSupportedVersionCode": 2,
+  "downloadUrl": "https://runfello.com/downloads/RunFello-0.1.2-arm64.apk",
+  "sha256": "479b40bab99e47e40001f2b025017e2e849f68b2dcc29e39fadab5a1b77cfbab",
+  "releaseNotes": [
+    "首页移除家庭限定文案，适用于更多跑步伙伴",
+    "启动时自动检查新版本并展示更新说明",
+    "支持可选更新与最低版本强制更新"
+  ]
+}
